@@ -18,4 +18,3 @@ Add a game
 Edit a game entry in games.json. Set a unique slug, title, category, description, controls, colors, and a cover image. To embed a game, use an embed URL that you own or are allowed to use. Current entries have no game embeds; their pages clearly show guide-only status and do not pretend the game is playable.
 
 The site includes no analytics, advertising, paid APIs, or external font downloads.
-
